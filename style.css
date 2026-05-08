@@ -1,0 +1,75 @@
+/* --- Global Styles --- */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+    padding: 20px;
+    margin: 0;
+}
+
+header {
+    text-align: center;
+    background-color: #ff0000; /* YouTube Red */
+    color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* --- Step Layout --- */
+.step-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    gap: 20px;
+}
+
+.step-text {
+    flex: 1;
+}
+
+.step-text h2 {
+    color: #cc0000;
+}
+
+.step-image {
+    flex: 1;
+    text-align: center;
+}
+
+/* --- Screenshot Formatting --- */
+img {
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+/* --- Final Video Section --- */
+.final-video {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.video-wrapper {
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 0.8rem;
+    color: #777;
+}
